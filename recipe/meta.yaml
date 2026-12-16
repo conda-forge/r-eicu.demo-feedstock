@@ -3,7 +3,7 @@
 
 package:
   name: r-eicu.demo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -11,7 +11,7 @@ source:
   sha256: f38d2bb1276602a54712ab711f07b477031dc018c23605daa8caa062d412d51c
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
